@@ -1,0 +1,108 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+body{
+    height: 100vh;
+    width: 100vw;
+    background-color: rgb(18, 18, 18);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+div.container{
+    height: 50%;
+    max-width: 90%;
+    border-radius: 10%;
+    color: white;
+    padding: 1.5rem 1.5rem 3rem 1.5rem;
+    background-color: black;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    flex-direction: column;
+}
+
+form{
+    height: 100%;
+    max-width: 100%;
+    display: flex;
+    gap: 1rem;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+input{
+    height: 2rem;
+    width: 90%;
+    border-radius: 10px;
+    outline: none;
+    padding: 1rem;
+    font-size: 1.5rem;
+    background-color: white;
+    cursor: pointer;
+}
+
+input::placeholder{
+    font-size: 1rem;
+    color: black;
+    font-weight: bold;
+}
+
+.buttons{
+    height: 90%;
+    width: 90%;
+    border-radius: 10%;
+    display: grid;
+    gap: 5px;
+    grid-template-columns: 25% 25% 25% 25%;
+    grid-template-rows: 20% 20% 20% 20% 20%;
+}
+
+button{
+    border-radius: 10px;
+    outline: white;
+    border: 1px solid white;
+    font-weight: bold;
+    font-size: 1.2rem;
+    text-align: center;
+}
+
+button:active{
+    animation: activeAni 500ms ease-out forwards;
+    box-shadow: 0px 2px 2px 2px rgba(00, 111, 111, .9);
+}
+
+button:hover{
+    background-color: black;
+    font-weight: bold;
+    color: white;
+    transform: scale(1) translateY(-3px);
+    transition: transform 500ms ease-in, background .2s ease, font-weight .1s ease, color .2s ease;
+}
+
+
+@keyframes activeAni {
+    0%{
+        transform: scale(1);
+    }
+    30%{
+        transform: scale(.9);
+    }
+    60%{
+        transform: scale(1.1);
+    }
+    100%{
+        transform: scale(1);
+    }
+}
+
+
+
+
